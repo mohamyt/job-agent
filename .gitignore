@@ -1,0 +1,49 @@
+# Local configuration and encrypted profile backups
+.env
+.env.*
+!.env.example
+/profile_exports/
+/*.japrofile
+/profile_extra.json
+/user_confirmed_profile.json
+/search_urls.csv
+/my matches.txt
+/readme.txt
+/debug.log
+/test_email.py
+/=1.40.0
+/gmail_oauth_client.json
+/*credentials*.json
+/*-node-*.json
+/*oauth*.json
+/client_secret*.json
+*.dpapi
+/token.json
+
+# Candidate documents and private runtime data
+/application_documents/*
+!/application_documents/.gitkeep
+/cv/
+/certificates/
+/data/
+/logs/
+/sessions/
+/applied/
+/screenshots/
+/work/
+job_applier/vendor/applypilot/autopilot/
+job_applier/vendor/agent_apply/
+
+# Python and local tooling
+.venv/
+.tools/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.claude/
+
+.portable-deps/
+
+.portable-python/
